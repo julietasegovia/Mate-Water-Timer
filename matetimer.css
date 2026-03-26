@@ -45,7 +45,7 @@ hr{
 }
 
 #options, #weather, #choice{
-    width: 450px;
+    width: 250px;
     height: 70px;
     margin: 0 auto;
     color: rgb(216, 245, 216);
