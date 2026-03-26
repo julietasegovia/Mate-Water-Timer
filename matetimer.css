@@ -44,14 +44,15 @@ hr{
     padding: 0 10px;
 }
 
-#options, #weather, #choice{
-    width: 250px;
-    height: 70px;
-    margin: 0 auto;
+#options, #weather, #choice {
+    width: min(450px, 90%);
+    max-width: 450px;
+    height: auto;
+    min-height: 70px;
+    margin: 20px auto 0;
     color: rgb(216, 245, 216);
     border: 3px solid rgb(186, 222, 186);
     display: grid;
-    grid-template-rows: 1 1fr;
     grid-template-columns: repeat(2, 1fr);
     margin-top: 20px;
 }
