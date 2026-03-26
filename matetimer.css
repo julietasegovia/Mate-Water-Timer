@@ -1,8 +1,24 @@
 body{
     background-image: url("./background.jpg.jpg");
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center;
     font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
     color: rgb(216, 245, 216);
     text-align: center;
+    margin: 0;
+    padding: 20px;
+    min-height: 100vh;
+}
+
+h1{
+    font-size: clamp(1.5rem, 6vw, 2.5rem);
+    margin: 0.5em 0;
+}
+
+h2{
+    font-size: clamp(1.2rem, 5vw, 1.8rem);
+    margin: 0.5em 0;
 }
 
 hr{
@@ -10,11 +26,13 @@ hr{
     height: 2px;
     background-color: rgb(216, 245, 216);
     border: 0;
+    margin: 1rem auto;
 }
 
 #base-timer{
     background-color: rgb(96, 159, 96);
-    width: 450px;
+    width: min(450px, 90%);
+    max-width: 450px;
     height: 50px;
     margin: 0 auto;
     font-size: 45px;
@@ -22,9 +40,11 @@ hr{
     display: flex;
     justify-content: center;
     align-items: center;
+    word-break: break-word;
+    padding: 0 10px;
 }
 
-#options{
+#options, #weather, #choice{
     width: 450px;
     height: 70px;
     margin: 0 auto;
@@ -36,7 +56,7 @@ hr{
     margin-top: 20px;
 }
 
-.option-timer{
+.option-timer, .weather-timer, .choice-timer{
     border: 3px solid rgb(186, 222, 186);
     display: flex;
     justify-content: center;
@@ -45,59 +65,7 @@ hr{
     font-size: 27px;
 }
 
-.pointed-option{
-    background-color: rgb(119, 204, 119);
-    color: rgb(216, 245, 216);
-}
-
-#weather{
-    width: 450px;
-    height: 70px;
-    margin: 0 auto;
-    color: rgb(216, 245, 216);
-    border: 3px solid rgb(186, 222, 186);
-    display: grid;
-    grid-template-rows: 1 1fr;
-    grid-template-columns: repeat(2, 1fr);
-    margin-top: 20px;
-}
-
-.weather-timer{
-    border: 3px solid rgb(186, 222, 186);
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
-    font-size: 27px;
-}
-
-.weather-option{
-    background-color: rgb(119, 204, 119);
-    color: rgb(216, 245, 216);
-}
-
-#choice{
-    width: 450px;
-    height: 70px;
-    margin: 0 auto;
-    color: rgb(216, 245, 216);
-    border: 3px solid rgb(186, 222, 186);
-    display: grid;
-    grid-template-rows: 1 1fr;
-    grid-template-columns: repeat(2, 1fr);
-    margin-top: 20px;
-}
-
-.choice-timer{
-    border: 3px solid rgb(186, 222, 186);
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
-    font-size: 27px;
-}
-
-.choice-option{
+.pointed-option, .weather-option, .choice-option{
     background-color: rgb(119, 204, 119);
     color: rgb(216, 245, 216);
 }
