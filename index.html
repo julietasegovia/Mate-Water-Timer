@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="eng">
+    <head>
+        <meta charset = "UTF8">
+        <meta name = "viewport" content="width=device-width, initial scale= 1.0">
+        <title>Mate Timer</title>
+        <link rel="stylesheet" href="matetimer.css">
+    </head>
+    <body>
+        <h1>Time the water for your mate</h1>
+        <hr>
+        <br>
+        <div id="base-timer">
+            <p id="base-timer-display">Choose!</p>
+        </div>
+        <br>
+        <h2>What kind of pot do you have?</h2>
+        <div id="options">
+            <div data-cell-index="0" class ="option-timer">Regular</div>
+            <div data-cell-index="1" class ="option-timer">Electric</div>
+        </div>
+        <br>
+        <h2>Is it warmer or colder outside?</h2>
+        <div id="weather">
+            <div data-cell-index="0" class ="weather-timer">Warmer</div>
+            <div data-cell-index="1" class ="weather-timer">Colder</div>
+        </div>
+        <br>
+        <h2>Do you have your mate a little hotter?</h2>
+        <div id="choice">
+            <div data-cell-index="0" class ="choice-timer">Normal</div>
+            <div data-cell-index="1" class ="choice-timer">Hotter</div>
+        </div>
+        <button id="start-timer">Start Timer</button>
+        <br>
+        <script src="matetimer.js"></script>
+    </body>
+</html>
